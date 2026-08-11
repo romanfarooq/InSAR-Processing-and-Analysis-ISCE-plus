@@ -1,0 +1,10 @@
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+*.DS_Store
+.vscode
+install.md
+environment.yml
+
+# Python bytecode cache
+__pycache__/
+*.pyc
